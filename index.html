@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,106 +7,665 @@
   <meta name="theme-color" content="#090d18">
   <meta name="description" content="Shrilaxmi Bhat — AI/ML Engineer building intelligent systems, recommendations, and cloud anomaly detection.">
   <title>Shrilaxmi Bhat | AI/ML Engineer</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <!-- Navigation -->
   <header class="nav-wrap">
     <nav class="nav container">
-      <a class="brand" href="#home"><span class="brand-mark">SB</span><span>Shrilaxmi Bhat</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact" class="nav-cta">Contact ↗</a>
+
+      <a class="brand" href="#home">
+        <span class="brand-mark">SB</span>
+        <span>Shrilaxmi Bhat</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="primary-navigation">
+        ☰
+      </button>
+
+      <div class="nav-links" id="primary-navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-cta">Contact ↗</a>
       </div>
+
     </nav>
   </header>
 
   <main>
+
+    <!-- Hero -->
     <section class="hero container" id="home">
+
       <div class="hero-copy">
-        <div class="eyebrow"><span class="status-dot"></span> AI / MACHINE LEARNING ENGINEER</div>
-        <h1>Building intelligent systems<br><span class="gradient-text">with real-world impact.</span></h1>
-        <p class="hero-lead">I’m Shrilaxmi, a Computer Science engineering student specializing in AI &amp; ML. I enjoy turning data, research, and emerging AI technologies into useful applications.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="button secondary" href="Shrilaxmi_Bhat_Resume.pdf" download>Download résumé <span>↓</span></a>
+
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          AI / MACHINE LEARNING ENGINEER
         </div>
-        <div class="hero-meta"><span>📍 India</span><span>·</span><span>Open to AI/ML opportunities</span></div>
+
+        <h1>
+          Building intelligent systems<br>
+          <span class="gradient-text">with real-world impact.</span>
+        </h1>
+
+        <p class="hero-lead">
+          I’m Shrilaxmi, a Computer Science engineering student specializing
+          in AI &amp; ML. I enjoy turning data, research, and emerging AI
+          technologies into useful applications.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">
+            Explore my work <span>↗</span>
+          </a>
+
+          <a class="button secondary" href="Shrilaxmi_Bhat_Resume.pdf" download>
+            Download résumé <span>↓</span>
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>📍 India</span>
+          <span>·</span>
+          <span>Open to AI/ML opportunities</span>
+        </div>
+
       </div>
+
       <div class="hero-visual" aria-label="Decorative AI network illustration">
-        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-        <div class="core"><span>AI</span><small>MODEL<br>CORE</small></div>
-        <div class="node node-a">ML<span>01</span></div><div class="node node-b">DATA<span>02</span></div>
-        <div class="node node-c">NLP<span>03</span></div><div class="node node-d">SYS<span>04</span></div>
-        <div class="visual-caption"><span class="status-dot"></span> Learning · Building · Improving</div>
+
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+
+        <div class="core">
+          <span>AI</span>
+          <small>MODEL<br>CORE</small>
+        </div>
+
+        <div class="node node-a">ML<span>01</span></div>
+        <div class="node node-b">DATA<span>02</span></div>
+        <div class="node node-c">NLP<span>03</span></div>
+        <div class="node node-d">SYS<span>04</span></div>
+
+        <div class="visual-caption">
+          <span class="status-dot"></span>
+          Learning · Building · Improving
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Skills ticker -->
+    <section class="ticker">
+      <div class="ticker-track">
+        MACHINE LEARNING <span>✳</span>
+        DEEP LEARNING <span>✳</span>
+        RECOMMENDER SYSTEMS <span>✳</span>
+        CLOUD ANOMALY DETECTION <span>✳</span>
+        NLP &amp; LLMs <span>✳</span>
+        MACHINE LEARNING <span>✳</span>
       </div>
     </section>
 
-    <section class="ticker"><div class="ticker-track">MACHINE LEARNING <span>✳</span> DEEP LEARNING <span>✳</span> RECOMMENDER SYSTEMS <span>✳</span> CLOUD ANOMALY DETECTION <span>✳</span> NLP &amp; LLMs <span>✳</span> MACHINE LEARNING <span>✳</span></div></section>
-
+    <!-- About -->
     <section class="section container" id="about">
-      <div class="section-heading"><div><div class="eyebrow">01 / ABOUT</div><h2>Curious by nature.<br><span class="muted">Engineer by practice.</span></h2></div><p class="section-intro">I’m interested in practical AI, model-driven decision systems, and building software that makes complex technology useful.</p></div>
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">01 / ABOUT</div>
+
+          <h2>
+            Curious by nature.<br>
+            <span class="muted">Engineer by practice.</span>
+          </h2>
+        </div>
+
+        <p class="section-intro">
+          I’m interested in practical AI, model-driven decision systems,
+          and building software that makes complex technology useful.
+        </p>
+
+      </div>
+
       <div class="about-grid">
-        <article class="info-card"><div class="card-icon">⌘</div><h3>My focus</h3><p>Machine learning, deep learning, anomaly detection, recommendation systems, and time-series analysis.</p></article>
-        <article class="info-card"><div class="card-icon">⌁</div><h3>My approach</h3><p>Combine research and experimentation with software engineering to create systems that are measurable, useful, and deployable.</p></article>
-        <article class="info-card"><div class="card-icon">◎</div><h3>Currently</h3><p>B.E. CSE — Artificial Intelligence &amp; Machine Learning, Anjuman Institute of Technology and Management.</p><div class="card-foot">CGPA 8.42 · 7th Semester</div></article>
+
+        <article class="info-card">
+          <div class="card-icon">⌘</div>
+          <h3>My focus</h3>
+          <p>
+            Machine learning, deep learning, anomaly detection,
+            recommendation systems, and time-series analysis.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">⌁</div>
+          <h3>My approach</h3>
+          <p>
+            Combine research and experimentation with software engineering
+            to create systems that are measurable, useful, and deployable.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">◎</div>
+          <h3>Currently</h3>
+          <p>
+            B.E. CSE — Artificial Intelligence &amp; Machine Learning,
+            Anjuman Institute of Technology and Management.
+          </p>
+          <div class="card-foot">CGPA 8.42 · 7th Semester</div>
+        </article>
+
       </div>
+
     </section>
 
+    <!-- Skills -->
     <section class="section container" id="skills">
-      <div class="section-heading"><div><div class="eyebrow">02 / TOOLKIT</div><h2>Tools I work with</h2></div><p class="section-intro">A growing toolkit across machine learning, data, and application development.</p></div>
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">02 / TOOLKIT</div>
+          <h2>Tools I work with</h2>
+        </div>
+
+        <p class="section-intro">
+          A growing toolkit across machine learning, data,
+          and application development.
+        </p>
+
+      </div>
+
       <div class="skills-grid">
-        <div class="skill-group"><h3>Programming &amp; Data</h3><div class="tags"><span>Python</span><span>SQL</span><span>Pandas</span><span>MySQL</span></div></div>
-        <div class="skill-group"><h3>ML / DL</h3><div class="tags"><span>Scikit-learn</span><span>PyTorch</span><span>LSTM</span><span>GraphSAGE</span><span>XGBoost</span><span>LightGBM</span></div></div>
-        <div class="skill-group"><h3>AI &amp; Algorithms</h3><div class="tags"><span>LLMs</span><span>OCR</span><span>Qwen-based Extraction</span><span>TF-IDF</span><span>Cosine Similarity</span></div></div>
-        <div class="skill-group"><h3>Development</h3><div class="tags"><span>Flask</span><span>Flutter</span><span>Spring Boot</span><span>HTML / CSS</span><span>Git</span><span>GitHub</span></div></div>
+
+        <div class="skill-group">
+          <h3>Programming &amp; Data</h3>
+          <div class="tags">
+            <span>Python</span>
+            <span>SQL</span>
+            <span>Pandas</span>
+            <span>MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>ML / DL</h3>
+          <div class="tags">
+            <span>Scikit-learn</span>
+            <span>PyTorch</span>
+            <span>LSTM</span>
+            <span>GraphSAGE</span>
+            <span>XGBoost</span>
+            <span>LightGBM</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>AI &amp; Algorithms</h3>
+          <div class="tags">
+            <span>LLMs</span>
+            <span>OCR</span>
+            <span>Qwen-based Extraction</span>
+            <span>TF-IDF</span>
+            <span>Cosine Similarity</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Development</h3>
+          <div class="tags">
+            <span>Flask</span>
+            <span>Flutter</span>
+            <span>Spring Boot</span>
+            <span>HTML / CSS</span>
+            <span>Git</span>
+            <span>GitHub</span>
+          </div>
+        </div>
+
       </div>
+
     </section>
 
+    <!-- Projects -->
     <section class="section container" id="projects">
-      <div class="section-heading"><div><div class="eyebrow">03 / SELECTED WORK</div><h2>Projects &amp; experiments</h2></div><p class="section-intro">A selection of systems I’ve developed, researched, or am actively building.</p></div>
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">03 / SELECTED WORK</div>
+          <h2>Projects &amp; experiments</h2>
+        </div>
+
+        <p class="section-intro">
+          A selection of systems I’ve developed, researched,
+          or am actively building.
+        </p>
+
+      </div>
+
       <div class="projects-grid">
+
+        <!-- Project 1: MLSE -->
         <article class="project-card featured">
-          <div class="project-top"><span class="project-number">01</span><span class="project-status completed">RESEARCH · COMPLETED</span></div>
-          <div class="project-art art-cloud"><div class="cloud-ring"></div><div class="cloud-label">MLSE <small>DETECTION CASCADE</small></div><span class="pulse p1"></span><span class="pulse p2"></span><span class="pulse p3"></span></div>
-          <div class="project-content"><div class="eyebrow">AI / ML · CLOUD SYSTEMS</div><h3>Multi-Layered Cloud Anomaly Detection</h3><p>A research-grade anomaly detection framework using infrastructure metrics, service-network behaviour, and application logs, with selective escalation to reduce unnecessary computation and support root-cause analysis.</p><div class="tags"><span>HGB</span><span>LSTM</span><span>Random Forest</span><span>GraphSAGE</span><span>TinyBERT</span></div><div class="project-links"><a href="https://github.com/Siri-shrilaxmi/MLSE_Cloud_Anomaly_Detection" target="_blank" rel="noopener">View repository ↗</a><span>Final-year research project</span></div></div>
+
+          <div class="project-top">
+            <span class="project-number">01</span>
+            <span class="project-status completed">
+              RESEARCH · COMPLETED
+            </span>
+          </div>
+
+          <div class="project-art art-cloud">
+            <div class="cloud-ring"></div>
+
+            <div class="cloud-label">
+              MLSE
+              <small>DETECTION CASCADE</small>
+            </div>
+
+            <span class="pulse p1"></span>
+            <span class="pulse p2"></span>
+            <span class="pulse p3"></span>
+          </div>
+
+          <div class="project-content">
+
+            <div class="eyebrow">AI / ML · CLOUD SYSTEMS</div>
+
+            <h3>Multi-Layered Cloud Anomaly Detection</h3>
+
+            <p>
+              A research-grade anomaly detection framework using
+              infrastructure metrics, service-network behaviour,
+              and application logs, with selective escalation to reduce
+              unnecessary computation and support root-cause analysis.
+            </p>
+
+            <div class="tags">
+              <span>HGB</span>
+              <span>LSTM</span>
+              <span>Random Forest</span>
+              <span>GraphSAGE</span>
+              <span>TinyBERT</span>
+            </div>
+
+            <div class="project-links">
+
+              <a
+                href="https://github.com/Siri-shrilaxmi/MLSE_Cloud_Anomaly_Detection"
+                target="_blank"
+                rel="noopener noreferrer">
+                View repository ↗
+              </a>
+
+              <span>Final-year research project</span>
+
+            </div>
+
+          </div>
+
         </article>
+
+        <!-- Project 2: Streem Mate -->
         <article class="project-card">
-          <div class="project-top"><span class="project-number">02</span><span class="project-status ongoing">IN PROGRESS</span></div>
-          <div class="project-art art-stream"><div class="screen"><div class="screen-line"></div><div class="screen-line short"></div><div class="screen-pills"><i></i><i></i><i></i></div></div><span class="art-orb"></span></div>
-          <div class="project-content"><div class="eyebrow">LLM · RECOMMENDATION</div><h3>Streem Mate</h3><p>A movie and series discovery platform that structures natural-language preferences with an open-source LLM and ranks catalog results using personalized similarity and ranking techniques.</p><div class="tags"><span>LLM</span><span>TF-IDF</span><span>Cosine Similarity</span><span>XGBoost</span></div><div class="project-links"><span>Personal project · Ongoing</span></div></div>
+
+          <div class="project-top">
+            <span class="project-number">02</span>
+            <span class="project-status ongoing">IN PROGRESS</span>
+          </div>
+
+          <div class="project-art art-stream">
+
+            <div class="screen">
+              <div class="screen-line"></div>
+              <div class="screen-line short"></div>
+
+              <div class="screen-pills">
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+            </div>
+
+            <span class="art-orb"></span>
+
+          </div>
+
+          <div class="project-content">
+
+            <div class="eyebrow">LLM · RECOMMENDATION</div>
+
+            <h3>Streem Mate</h3>
+
+            <p>
+              A movie and series discovery platform that structures
+              natural-language preferences with an open-source LLM
+              and ranks catalog results using personalized similarity
+              and ranking techniques.
+            </p>
+
+            <div class="tags">
+              <span>LLM</span>
+              <span>TF-IDF</span>
+              <span>Cosine Similarity</span>
+              <span>XGBoost</span>
+            </div>
+
+            <div class="project-links">
+              <span>Personal project · Ongoing</span>
+            </div>
+
+          </div>
+
         </article>
+
+        <!-- Project 3: Billing & Expense Manager -->
         <article class="project-card">
-          <div class="project-top"><span class="project-number">03</span><span class="project-status completed">COMPLETED</span></div>
-          <div class="project-art art-billing"><div class="receipt"><b>EXPENSES</b><hr><span>Receipt scan</span><span>AI extraction</span><hr><strong>₹ · ANALYTICS</strong></div><div class="scan-frame"></div></div>
-          <div class="project-content"><div class="eyebrow">FULL STACK · AI EXTRACTION</div><h3>Billing &amp; Expense Manager</h3><p>A receipt and expense management application with OCR and Qwen-based AI extraction, built with a Flutter client and a Spring Boot backend.</p><div class="tags"><span>Flutter</span><span>Spring Boot</span><span>MySQL</span><span>Python</span><span>OCR</span><span>Qwen</span></div><div class="project-links"><span>Personal project · Completed</span></div></div>
+
+          <div class="project-top">
+            <span class="project-number">03</span>
+            <span class="project-status completed">COMPLETED</span>
+          </div>
+
+          <div class="project-art art-billing">
+
+            <div class="receipt">
+              <b>EXPENSES</b>
+              <hr>
+              <span>Receipt scan</span>
+              <span>AI extraction</span>
+              <hr>
+              <strong>₹ · ANALYTICS</strong>
+            </div>
+
+            <div class="scan-frame"></div>
+
+          </div>
+
+          <div class="project-content">
+
+            <div class="eyebrow">FULL STACK · AI EXTRACTION</div>
+
+            <h3>Billing &amp; Expense Manager</h3>
+
+            <p>
+              A receipt and expense management application with OCR
+              and Qwen-based AI extraction, built with a Flutter client
+              and a Spring Boot backend.
+            </p>
+
+            <div class="tags">
+              <span>Flutter</span>
+              <span>Spring Boot</span>
+              <span>MySQL</span>
+              <span>Python</span>
+              <span>OCR</span>
+              <span>Qwen</span>
+            </div>
+
+            <div class="project-links">
+
+              <a
+                href="https://github.com/Siri-shrilaxmi/billing-expense-manager"
+                target="_blank"
+                rel="noopener noreferrer">
+                View repository ↗
+              </a>
+
+              <span>Personal project · Completed</span>
+
+            </div>
+
+          </div>
+
         </article>
+
+        <!-- Project 4: QR Safe -->
         <article class="project-card">
-          <div class="project-top"><span class="project-number">04</span><span class="project-status completed">COMPLETED</span></div>
-          <div class="project-art art-qr"><div class="qr-pattern">▦<span>⌁</span>▦<br>▦ ▦ ▦<br>▦<span>⌁</span>▦</div><div class="qr-scan"></div></div>
-          <div class="project-content"><div class="eyebrow">WEB · SECURITY</div><h3>QR Safe — QR Decoder</h3><p>A web application and Chrome extension for local QR decoding and backend-based payload classification.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Backend</span><span>Chrome Extension</span></div><div class="project-links"><span>College mini project</span></div></div>
+
+          <div class="project-top">
+            <span class="project-number">04</span>
+            <span class="project-status completed">COMPLETED</span>
+          </div>
+
+          <div class="project-art art-qr">
+
+            <div class="qr-pattern">
+              ▦<span>⌁</span>▦<br>
+              ▦ ▦ ▦<br>
+              ▦<span>⌁</span>▦
+            </div>
+
+            <div class="qr-scan"></div>
+
+          </div>
+
+          <div class="project-content">
+
+            <div class="eyebrow">WEB · SECURITY</div>
+
+            <h3>QR Safe — QR Decoder</h3>
+
+            <p>
+              A web application and Chrome extension for local QR
+              decoding and backend-based payload classification.
+            </p>
+
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Backend</span>
+              <span>Chrome Extension</span>
+            </div>
+
+            <div class="project-links">
+
+              <a
+                href="https://github.com/Siri-shrilaxmi/Qr_project"
+                target="_blank"
+                rel="noopener noreferrer">
+                View repository ↗
+              </a>
+
+              <span>College mini project</span>
+
+            </div>
+
+          </div>
+
         </article>
+
       </div>
-      <p class="repo-note">More code and project updates on <a href="https://github.com/Siri-shrilaxmi" target="_blank" rel="noopener">my GitHub profile ↗</a>.</p>
+
+      <p class="repo-note">
+        More code and project updates on
+        <a
+          href="https://github.com/Siri-shrilaxmi"
+          target="_blank"
+          rel="noopener noreferrer">
+          my GitHub profile ↗
+        </a>.
+      </p>
+
     </section>
 
+    <!-- Experience & Education -->
     <section class="section container" id="experience">
-      <div class="section-heading"><div><div class="eyebrow">04 / JOURNEY</div><h2>Experience &amp; education</h2></div></div>
-      <div class="timeline">
-        <div class="timeline-item"><div class="timeline-date">MAY — AUG 2026</div><div><h3>AI/ML Engineering Intern <span class="muted">· MR Tech Solutions</span></h3><p>Remote internship researching and planning a recommendation-engine workflow for a community-based fashion e-commerce platform, including approach exploration, algorithm selection, and data/application requirements.</p></div></div>
-        <div class="timeline-item"><div class="timeline-date">2024 — 2027</div><div><h3>B.E. Computer Science &amp; Engineering</h3><p>Artificial Intelligence &amp; Machine Learning · Anjuman Institute of Technology and Management</p><div class="card-foot">7th Semester · CGPA 8.42</div></div></div>
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">04 / JOURNEY</div>
+          <h2>Experience &amp; education</h2>
+        </div>
+
       </div>
-      <div class="achievements"><div class="eyebrow">HACKATHONS &amp; CHALLENGES</div><div class="achievement-list"><span>ISRO Bharatiya Antariksh Hackathon 2026</span><span>Smart India Hackathon 2026 · Internal college selection</span><span>National Fraud Prevention Challenge 2026</span><span>Nexathon · SDITM, Mangalore</span></div></div>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+
+          <div class="timeline-date">MAY — AUG 2026</div>
+
+          <div>
+
+            <h3>
+              AI/ML Engineering Intern
+              <span class="muted">· MR Tech Solutions</span>
+            </h3>
+
+            <p>
+              Remote internship researching and planning a
+              recommendation-engine workflow for a community-based
+              fashion e-commerce platform, including approach exploration,
+              algorithm selection, and data/application requirements.
+            </p>
+
+          </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+          <div class="timeline-date">2024 — 2027</div>
+
+          <div>
+
+            <h3>B.E. Computer Science &amp; Engineering</h3>
+
+            <p>
+              Artificial Intelligence &amp; Machine Learning ·
+              Anjuman Institute of Technology and Management
+            </p>
+
+            <div class="card-foot">
+              7th Semester · CGPA 8.42
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="achievements">
+
+        <div class="eyebrow">HACKATHONS &amp; CHALLENGES</div>
+
+        <div class="achievement-list">
+          <span>ISRO Bharatiya Antariksh Hackathon 2026</span>
+          <span>Smart India Hackathon 2026 · Internal college selection</span>
+          <span>National Fraud Prevention Challenge 2026</span>
+          <span>Nexathon · SDITM, Mangalore</span>
+        </div>
+
+      </div>
+
     </section>
 
+    <!-- Contact -->
     <section class="contact-section container" id="contact">
-      <div class="contact-panel"><div class="eyebrow">05 / LET’S CONNECT</div><h2>Have an opportunity<br><span class="gradient-text">or an interesting problem?</span></h2><p>I’d love to connect about AI/ML internships, projects, and opportunities to learn and build.</p><div class="hero-actions"><a class="button primary" href="mailto:shrilaxmisubrayabhat@gmail.com">Email me ↗</a><a class="button secondary" href="https://www.linkedin.com/in/shrilaxmi-bhat-6157963ab/" target="_blank" rel="noopener">LinkedIn ↗</a></div><div class="contact-links"><a href="https://github.com/Siri-shrilaxmi" target="_blank" rel="noopener">GitHub</a><span>·</span><a href="Shrilaxmi_Bhat_Resume.pdf" download>Résumé PDF</a><span>·</span><a href="mailto:shrilaxmisubrayabhat@gmail.com">Email</a></div></div>
+
+      <div class="contact-panel">
+
+        <div class="eyebrow">05 / LET’S CONNECT</div>
+
+        <h2>
+          Have an opportunity<br>
+          <span class="gradient-text">or an interesting problem?</span>
+        </h2>
+
+        <p>
+          I’d love to connect about AI/ML internships, projects,
+          and opportunities to learn and build.
+        </p>
+
+        <div class="hero-actions">
+
+          <a
+            class="button primary"
+            href="mailto:shrilaxmisubrayabhat@gmail.com">
+            Email me ↗
+          </a>
+
+          <a
+            class="button secondary"
+            href="https://www.linkedin.com/in/shrilaxmi-bhat-6157963ab/"
+            target="_blank"
+            rel="noopener noreferrer">
+            LinkedIn ↗
+          </a>
+
+        </div>
+
+        <div class="contact-links">
+
+          <a
+            href="https://github.com/Siri-shrilaxmi"
+            target="_blank"
+            rel="noopener noreferrer">
+            GitHub
+          </a>
+
+          <span>·</span>
+
+          <a href="Shrilaxmi_Bhat_Resume.pdf" download>
+            Résumé PDF
+          </a>
+
+          <span>·</span>
+
+          <a href="mailto:shrilaxmisubrayabhat@gmail.com">
+            Email
+          </a>
+
+        </div>
+
+      </div>
+
     </section>
+
   </main>
-  <footer class="container footer"><span>© <span id="year"></span> Shrilaxmi Bhat</span><span>Designed &amp; built for the journey ahead <b>✳</b></span><a href="#home">Back to top ↑</a></footer>
+
+  <!-- Footer -->
+  <footer class="container footer">
+
+    <span>
+      © <span id="year"></span> Shrilaxmi Bhat
+    </span>
+
+    <span>
+      Designed &amp; built for the journey ahead <b>✳</b>
+    </span>
+
+    <a href="#home">Back to top ↑</a>
+
+  </footer>
+
   <script src="script.js"></script>
+
 </body>
 </html>
